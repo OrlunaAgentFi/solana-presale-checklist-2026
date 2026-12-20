@@ -70,22 +70,23 @@ How to read those numbers with the checklist above:
 
 Projects often run staged rounds (for example Crescent, Half, and Full phases) with different prices or bonuses per round. Record for each round: price, bonus, cap, start and end dates, vesting, and claim date. The guide below explains how Orluna's rounds are structured:
 
-- [How to buy Orluna](https://orluna.xyz/blog/how-to-buy-orluna) — wallet steps and contribution flow
-- [Presale rounds: Crescent, Half, Full](https://orluna.xyz/blog/presale-rounds-crescent-half-full) — how the rounds differ
+- [How to buy Orluna](https://orluna.ai/blog/how-to-buy-orluna) — wallet steps and contribution flow
+- [Presale rounds: Crescent, Half, Full](https://orluna.ai/blog/presale-rounds-crescent-half-full) — how the rounds differ
 
 ## Before you contribute: final verification
 
-- [ ] Domain matches the official site exactly: orluna.xyz
+- [ ] Domain matches the official site exactly: orluna.ai
 - [ ] You arrived at the presale page from a link you verified, not a random DM or ad
 - [ ] You have screenshotted or saved the round price, bonus, and vesting terms
 - [ ] You know how and when tokens can be claimed
 - [ ] You have read the risk section above
 
-Ready to review the live terms? Visit the [Orluna presale](https://orluna.xyz/presale) page and compare its figures against this checklist before deciding.
+Ready to review the live terms? Visit the [Orluna presale](https://orluna.ai/presale) page and compare its figures against this checklist before deciding.
 
 ## Contact
 
 Orluna Team — orlunaxyz@gmail.com
+X: @OrlunaAI (https://x.com/OrlunaAI)
 
 ## Disclaimer
 
