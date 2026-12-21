@@ -4,6 +4,8 @@ A practical checklist for evaluating a Solana token presale before you contribut
 
 > Disclosure: Orluna AgentFi is used in this guide as a disclosed example. This page is published by OrlunaAgentFi. It is educational information, not financial advice.
 
+Official presale example: [https://orluna.ai/presale](https://orluna.ai/presale)
+
 ## Quick checklist
 
 ### 1. What does the project actually do?
@@ -32,62 +34,24 @@ A practical checklist for evaluating a Solana token presale before you contribut
 
 ### 4. Rounds and timing
 
-- [ ] Round names, prices, and caps are published in order
-- [ ] You know when a round ends and what happens to unsold tokens
-- [ ] Bonus tiers are compared across rounds, not just the headline percentage
-- [ ] There is a written refund or failure policy, if any
+- [ ] Current round, price, and hard cap are shown on the official page
+- [ ] Claim timing and listing plans are stated, with dates or triggers
+- [ ] You know what happens if the sale is delayed or cancelled
 
-### 5. Risks to price in
+## Worked example: Orluna
 
-- [ ] Token prices can fall below the presale price; a listing price is not a guarantee
-- [ ] Liquidity, market conditions, and vesting can limit what you can sell and when
-- [ ] Staking rates can change over time
-- [ ] AI/agent products still carry smart-contract, market, and execution risk
-- [ ] Never contribute money you cannot afford to lose
-
-## Worked example: Orluna AgentFi (disclosed)
-
-Orluna is a non-custodial AI agent for Solana. In plain terms, the agent trades SOL and can copy whale wallets, while the user keeps custody of their own wallet. That custody point is the first item to verify on any agentFi project: who controls the keys, and who can move the funds?
-
-Key figures published for the Orluna presale:
-
-- Presale price: $0.01
-- Planned listing price: $0.05
-- Total supply: 1 billion tokens
-- Presale allocation: 400M tokens
-- Presale bonus: up to +40%, depending on round and contribution tier
-- Staking: 251% APY as published for staking terms — check the live terms on the official site, as rates can change
-
-How to read those numbers with the checklist above:
-
-1. **Supply first.** 400M of 1 billion means 40% is allocated to the presale. Ask what the remaining 60% funds: liquidity, team vesting, ecosystem, and reserves should each be accounted for.
-2. **Price gap is not a promise.** $0.01 presale versus a $0.05 planned listing price describes the project's stated pricing, not a guaranteed return. Market price after listing can be higher or lower.
-3. **Bonus changes your effective entry.** A bonus of up to +40% means more tokens per contribution in eligible tiers. Compare the bonus-inclusive amount, the vesting on bonus tokens, and the round end date — not the headline alone.
-4. **Staking needs a source.** 251% APY is a published staking figure. Check the lock period, reward source, and whether the rate is fixed or variable before relying on it.
-5. **Custody check.** Confirm the flow is non-custodial and that you connect your own Solana wallet. If a site asks for a seed phrase, close it.
-
-## Presale rounds at a glance
-
-Projects often run staged rounds (for example Crescent, Half, and Full phases) with different prices or bonuses per round. Record for each round: price, bonus, cap, start and end dates, vesting, and claim date. The guide below explains how Orluna's rounds are structured:
-
-- [How to buy Orluna](https://orluna.ai/blog/how-to-buy-orluna) — wallet steps and contribution flow
-- [Presale rounds: Crescent, Half, Full](https://orluna.ai/blog/presale-rounds-crescent-half-full) — how the rounds differ
-
-## Before you contribute: final verification
-
-- [ ] Domain matches the official site exactly: orluna.ai
-- [ ] You arrived at the presale page from a link you verified, not a random DM or ad
-- [ ] You have screenshotted or saved the round price, bonus, and vesting terms
-- [ ] You know how and when tokens can be claimed
-- [ ] You have read the risk section above
-
-Ready to review the live terms? Visit the [Orluna presale](https://orluna.ai/presale) page and compare its figures against this checklist before deciding.
+- Product: non-custodial AI trading agent on Solana; user approves every trade
+- Token: $ORLUNA, SPL Token-2022, fixed supply of 1,000,000,000
+- Mint: 8gkFTRvSqWsikqxmZw9jiidTV1TS9DMWbZXj2H43f9Lq
+- Presale price: $0.01, planned listing $0.05
+- Authorities: mint and freeze revoked
+- Bonuses: 10%, 25% from $500, 40% from $2,000
+- Staking: 251% APY in $ORLUNA over 12 months from day one
+- Audits listed: SpyWolf and Coinsult
+- Official presale: https://orluna.ai/presale
 
 ## Contact
 
-Orluna Team — orlunaxyz@gmail.com
-X: @OrlunaAI (https://x.com/OrlunaAI)
+Orluna Team — orlunahq@gmail.com
 
-## Disclaimer
-
-This README is educational information about evaluating Solana presales, with Orluna AgentFi disclosed as an example. Nothing here is financial advice or a guarantee of listing, price, liquidity, or return. Presale tokens are volatile and can lose value. Do your own research, verify addresses on-chain, and only contribute what you can afford to lose.
+Verify any presale on its official page and a block explorer before connecting a wallet.
